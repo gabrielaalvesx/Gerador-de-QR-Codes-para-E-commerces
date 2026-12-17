@@ -51,7 +51,11 @@ O projeto foi desenvolvido durante a Formação Node.js da [Digital Innovation O
 
 Confira o funcionamento da aplicação, desde a inserção do link até a geração do QR Code.
 
-ARRASTE O VÍDEO AQUI
+
+
+https://github.com/user-attachments/assets/664d3e52-ae75-466d-bfa5-d82dc860f8a4
+
+
 
 ---
 
