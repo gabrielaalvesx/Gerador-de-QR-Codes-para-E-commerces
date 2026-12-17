@@ -1,5 +1,3 @@
-<div align="center">
-
 # Vitrine QR
 
 **Transforme links de produtos em QR Codes pelo terminal.**
@@ -9,8 +7,6 @@
 ![Formatos de saída](https://img.shields.io/badge/Exportação-PNG%20%7C%20SVG-6335B8?style=flat-square)
 
 [**▶ Ver demonstração em vídeo (MP4)**](./video/vitrine-qr-demo.mp4) · [Início rápido](#início-rápido) · [Personalização](#personalização) · [Testes](#testes)
-
-</div>
 
 ## Da etiqueta à página do produto
 
